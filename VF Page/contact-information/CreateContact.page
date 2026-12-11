@@ -1,0 +1,29 @@
+<apex:page  lightningStylesheets="true"
+            controller="CreateContactController"
+            sidebar="false"
+            showHeader="false">
+
+    <apex:pageMessages></apex:pageMessages>
+
+    <apex:form id="mainForm">
+        
+        <apex:pageBlock title="Create or Update Contact">
+
+        <apex:pageBlockButtons location="bottom">
+            <apex:commandButton value="Save" action="{!save}"></apex:commandButton>
+        </apex:pageBlockButtons>
+
+        <apex:pageBlockSection columns="2">
+            <apex:inputField value="{!contact.Name}"></apex:inputField>
+            <apex:inputField value="{!contact.Phone}"></apex:inputField>
+            <apex:inputField value="{!contact.Fax}"></apex:inputField>
+            <apex:inputField value="{!contact.Title}"></apex:inputField>
+            <apex:inputField value="{!contact.Department}"></apex:inputField>
+        </apex:pageBlockSection>
+            
+        </apex:pageBlock>
+
+    </apex:form>
+
+
+</apex:page>
