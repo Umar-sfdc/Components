@@ -1,0 +1,45 @@
+<apex:page  standardController="Account"
+            extensions="AccountExtensionController"
+            lightningStylesheets="true"
+            language="en-US">
+    
+    <apex:pageMessages></apex:pageMessages>
+
+    <apex:form id="mainForm">
+        <apex:pageBlock title="Quick Account Save or Update">
+            <apex:pageBlockButtons location="bottom">
+                <apex:commandButton value="Save" action="{!save}"></apex:commandButton>
+                <apex:commandButton value="Cancel" action="{!cancel}"></apex:commandButton>
+            </apex:pageBlockButtons>
+
+            <apex:pageBlockSection title="Account General Infromation" columns="2">
+                <apex:inputField value="{!account.Name}"></apex:inputField>
+                <apex:inputField value="{!account.Phone}"></apex:inputField>
+                <apex:inputField value="{!account.Site}"></apex:inputField>
+            </apex:pageBlockSection>
+
+            <apex:pageBlockSection title="Accouting Details" columns="2">
+                <apex:inputField value="{!account.Fax}"></apex:inputField>
+                <apex:inputField value="{!account.Rating}"></apex:inputField>
+                <apex:inputField value="{!account.Industry}"></apex:inputField>
+                <apex:inputField value="{!account.AnnualRevenue}"></apex:inputField>
+                <apex:inputField value="{!account.AccountNumber}"></apex:inputField>
+            </apex:pageBlockSection>
+
+            <apex:pageBlockSection title="Address" columns="2">
+                <apex:inputField value="{!Account.BillingStreet}" />
+                <apex:inputField value="{!Account.BillingCity}" />
+                <apex:inputField value="{!Account.BillingState}" />
+                <apex:inputField value="{!Account.BillingPostalCode}" />
+                <apex:inputField value="{!Account.BillingCountry}" />
+
+                <apex:inputField value="{!Account.ShippingStreet}" />
+                <apex:inputField value="{!Account.ShippingCity}" />
+                <apex:inputField value="{!Account.ShippingState}" />
+                <apex:inputField value="{!Account.ShippingPostalCode}" />
+                <apex:inputField value="{!Account.ShippingCountry}" />
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+
+</apex:page>
